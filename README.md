@@ -6,7 +6,7 @@
 <!-- Animated Typing Subtitle -->
 <div align="center">
   <a href="https://github.com/DENNYYESSAR">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=650&lines=Building+Scalable+Backend+Systems+%26+APIs;Engineering+AI+Agents+%26+RAG+Pipelines;Python+%E2%80%A2+TypeScript+%E2%80%A2+FastAPI+%E2%80%A2+Next.js;ALX+Software+Engineering+Builder" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=650&lines=Full-Stack+%26+Backend+Software+Engineer;Building+HealthTech+%E2%80%A2+AI+%E2%80%A2+FinTech+Systems;Python+%E2%80%A2+TypeScript+%E2%80%A2+FastAPI+%E2%80%A2+Next.js;ALX+Software+Engineering+Builder" alt="Typing SVG" />
   </a>
 </div>
 
@@ -28,14 +28,9 @@
 ```yaml
 name: Dennis Okeri (@DENNYYESSAR)
 location: Kenya
-role: Backend & AI Software Engineer
+role: Full-Stack Software Engineer
 focus:
-  - Designing resilient REST APIs & distributed backend services
-  - Building LLM-powered applications, AI agents, and RAG pipelines
-  - Shipping full-stack TypeScript & Python web applications
-currently_exploring:
-  - Agentic AI workflows (Vercel AI SDK, LangChain, Google Gemini)
-  - High-performance Python & TypeScript backends (FastAPI, Bun, Next.js)
+  - Building systems, RAG pipelines, and intelligent assistants
 ```
 
 ---
@@ -72,11 +67,10 @@ currently_exploring:
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| [**marvel-ai-backend**](https://github.com/DENNYYESSAR/marvel-ai-backend) & [**marvel-platform**](https://github.com/DENNYYESSAR/marvel-platform) | AI Teaching Assistant platform with document ingestion, RAG, and speech capabilities | `FastAPI` `LangChain` `Gemini` `ChromaDB` `Next.js` `Firebase` |
-| [**my-agent**](https://github.com/DENNYYESSAR/my-agent) | Custom AI agent built on Bun and TypeScript with Google Gemini | `TypeScript` `Bun` `Vercel AI SDK` `@ai-sdk/google` |
-| [**Polly-API**](https://github.com/DENNYYESSAR/Polly-API) & [**alx-polly**](https://github.com/DENNYYESSAR/alx-polly) | Full-stack polling application with JWT auth, REST API, and modern UI | `FastAPI` `SQLAlchemy` `Next.js` `TypeScript` `Supabase` |
-| [**crypto-exchange-backend**](https://github.com/DENNYYESSAR/crypto-exchange-backend) | Cryptocurrency trading and management platform backend | `Node.js` `Express` `JavaScript` `Jest` |
-| [**alx-files_manager**](https://github.com/DENNYYESSAR/alx-files_manager) | Authenticated file management service with Redis caching and background workers | `Node.js` `Express` `Redis` `Bull` `MongoDB` |
+| **Hospital Management System (HMS)** | End-to-end hospital operations platform for patient records, appointments, billing, and clinical workflows | `Backend APIs` `Database Design` `Auth & RBAC` |
+| [**AfyaLynx**](https://github.com/DENNYYESSAR/AfyaLynx) & [**afyalynx_frontend**](https://github.com/DENNYYESSAR/afyalynx_frontend) | Telehealth application connecting patients and healthcare providers for remote consultations and care | `Full-Stack` `REST APIs` `Web UI` |
+| [**Marvel AI**](https://github.com/DENNYYESSAR/marvel-ai-backend) & [**marvel-platform**](https://github.com/DENNYYESSAR/marvel-platform) | AI Teaching Assistant platform with document ingestion, RAG pipelines, and speech capabilities | `FastAPI` `LangChain` `Gemini` `ChromaDB` `Next.js` `Firebase` |
+| [**Crypto Exchange**](https://github.com/DENNYYESSAR/crypto-exchange-backend) & [**Frontend**](https://github.com/DENNYYESSAR/crypto-exchange-frontend) | Cryptocurrency trading and portfolio management platform with real-time charts and JWT authentication | `Node.js` `Express` `React` `Chart.js` `JWT` |
 
 ---
 
@@ -110,10 +104,10 @@ currently_exploring:
   <a href="mailto:dennisokeri5@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-dennisokeri5%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <!-- Replace # with your LinkedIn and X/Twitter URLs -->
-  <a href="#">
+  <a href="https://www.linkedin.com/in/dennis-okeri/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <!-- Replace # with your X/Twitter URL -->
   <a href="#">
     <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
