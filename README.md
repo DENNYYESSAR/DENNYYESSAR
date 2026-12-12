@@ -1,7 +1,7 @@
 <!-- Animated Typing Subtitle -->
 <div align="center">
   <a href="https://github.com/DENNYYESSAR">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=650&lines=Full-Stack+%26+Backend+Software+Engineer;Building+HealthTech+%E2%80%A2+AI+%E2%80%A2+FinTech+Systems;Python+%E2%80%A2+TypeScript+%E2%80%A2+FastAPI+%E2%80%A2+Next.js;ALX+Software+Engineering+Builder" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=650&lines=Software+Engineer+%E2%80%A2+Cloud+%26+DevOps;Building+Scalable+Systems+%E2%80%A2+AI+%E2%80%A2+APIs;Python+%E2%80%A2+TypeScript+%E2%80%A2+Docker+%E2%80%A2+GCP+%E2%80%A2+Linux;Full-Stack+%E2%80%A2+Backend+%E2%80%A2+Infrastructure" alt="Typing SVG" />
   </a>
 </div>
 
