@@ -1,8 +1,3 @@
-<!-- Header Banner -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=220&section=header&text=Dennis%20Okeri&fontSize=56&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Backend%20%26%20AI%20Software%20Engineer%20%E2%80%A2%20Kenya&descAlignY=62&descSize=18" width="100%" alt="Dennis Okeri Header" />
-</div>
-
 <!-- Animated Typing Subtitle -->
 <div align="center">
   <a href="https://github.com/DENNYYESSAR">
